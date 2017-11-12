@@ -8,7 +8,7 @@ If it is greater than 5.7, need to jailbreak by soldering onto the serial bus.
 1. Check HW Serial number. HW Serial number should be start with: 90C6 which means it is KT2, BASIC
 2. Reset Kindle. Home > Menu > Settings > Menu > Reset. WAIT. Set Language.
 3. Copy update_KT2_5.6.0_initial.bin to the kindle via usb 
-4. hold down power > reset. This will do a software update. It will take a long time. Just wait ~10 mins or more.
+4. eject. hold down power > restart. This will do a software update. It will take a long time. Just wait ~10 mins or more.
 5. copy main-htmlviewer.tar.gz to the kindle. eject. 
 6. go home > search > type: ;installHtml - press return. it will restart.
 7. copy Update_jailbreak_hotfix_1.14.N_install.bin to the kindle. eject
@@ -21,8 +21,6 @@ If it is greater than 5.7, need to jailbreak by soldering onto the serial bus.
 1. Copy KUAL-KDK-2.0.azw2 to kindle IN THE /documents folder
 2. Copy /extensions and /mrpackages to the kindle
 3. go into kual and run > helper > install mrpackages
-4. copy Update_linkss_0.24.N_install_pw2_kt2_kv_pw3_koa_kt3.bin and Update_usbnet_0.21.N_install_pw2_kt2_kv_pw3_koa_kt3.bin to the kindle IN THE /mrpackages folder
-5. go into kual and run > helper > install mrpackages
 
 # Figure out how to wake from sleep
 
