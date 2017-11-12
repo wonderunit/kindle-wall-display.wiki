@@ -18,6 +18,12 @@ If it is greater than 5.7, need to jailbreak by soldering onto the serial bus.
 
 # Install proper software
 
+1. Copy KUAL-KDK-2.0.azw2 to kindle IN THE /documents folder
+2. Copy /extensions and /mrpackages to the kindle
+3. go into kual and run > helper > install mrpackages
+4. copy Update_linkss_0.24.N_install_pw2_kt2_kv_pw3_koa_kt3.bin and Update_usbnet_0.21.N_install_pw2_kt2_kv_pw3_koa_kt3.bin to the kindle IN THE /mrpackages folder
+5. go into kual and run > helper > install mrpackages
+
 # Figure out how to wake from sleep
 
 https://www.mobileread.com/forums/showthread.php?t=235821&page=2
