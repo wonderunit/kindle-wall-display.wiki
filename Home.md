@@ -22,6 +22,19 @@ If it is greater than 5.7, need to jailbreak by soldering onto the serial bus.
 2. Copy /extensions and /mrpackages to the kindle
 3. go into kual and run > helper > install mrpackages
 
+# Set up wifi
+
+1. settings > wireless > do it
+
+# to ssh in
+
+1. unplug
+2. go to kual and enable usb over networking
+3. add device in networking: Configure ipv4 manually, ip: 192.168.15.201 subnet: 255.255.255.0
+4. ssh root@192.168.15.244
+5. password: wario
+
+
 # Figure out how to wake from sleep
 
 https://www.mobileread.com/forums/showthread.php?t=235821&page=2
