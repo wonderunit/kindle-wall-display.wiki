@@ -37,6 +37,8 @@ If it is greater than 5.7, need to jailbreak by soldering onto the serial bus.
 
 # Figure out how to wake from sleep
 
+cat /proc/driver/rtc
+
 https://www.mobileread.com/forums/showthread.php?t=235821&page=2
 
 # Content server
