@@ -46,3 +46,35 @@ https://www.mobileread.com/forums/showthread.php?t=235821&page=2
 # Instructions for taking apart
 
 # Laser cut frames
+
+# TODO
+
+## kindle
+
+### software
+
+configure to update every hour during the day
+configure to update every 6 hour at night
+configure to update from raspberry pi
+configure to send mac address and battery level
+
+### hardware
+
+#### jailbreak
+
+take out of case
+solder up serial port https://www.mobileread.com/forums/showthread.php?t=267541
+http://yetanotherteenagerstechblog.blogspot.com/2015/08/kindle-paperwhite-2015-full-jailbreak.html
+
+#### battery mod
+
+hook up battery to charge circuit
+hook up to usb input
+package
+mount to frame
+mount to wall
+
+## server
+
+run on raspberry pi
+google keep api
